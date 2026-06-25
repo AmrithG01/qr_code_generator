@@ -1,0 +1,408 @@
+/* Layout */
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  height: 56px;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-brand {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar-links a {
+  font-size: 0.875rem;
+  color: #555;
+  transition: color 0.15s;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: #111;
+}
+
+.navbar-links button {
+  background: none;
+  border: none;
+  font-size: 0.875rem;
+  color: #555;
+  padding: 0;
+}
+
+.navbar-links button:hover {
+  color: #111;
+}
+
+/* Auth Forms */
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 56px);
+  padding: 1.5rem;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  padding: 2.5rem 2rem;
+}
+
+.auth-card h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.8rem;
+  color: #555;
+  margin-bottom: 0.35rem;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #111;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.6rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn-primary {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+  width: 100%;
+}
+
+.btn-primary:hover {
+  background: #333;
+  border-color: #333;
+  border-radius: 25px;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #111;
+  border-color: #ddd;
+}
+
+.btn-secondary:hover {
+  background: #f5f5f5;
+  border-radius: 25px;
+}
+
+.btn-danger {
+  background: #fff;
+  color: #c00;
+  border-color: #ddd;
+}
+
+.btn-danger:hover {
+  background: #fff5f5;
+  border-color: #c00;
+}
+
+.btn-sm {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.8rem;
+}
+
+.auth-link {
+  text-align: center;
+  margin-top: 1.25rem;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.auth-link a {
+  color: #111;
+  font-weight: 500;
+}
+
+.error-msg {
+  background: #fff5f5;
+  border: 1px solid #fcc;
+  color: #c00;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+/* Dashboard */
+.dashboard-header {
+  margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.dashboard-header p {
+  color: #888;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.dashboard-section h3 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+/* Generate Page */
+.generate-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 700px) {
+  .generate-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.generate-form {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  padding: 1.5rem;
+}
+
+.generate-preview {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.generate-preview img {
+  max-width: 260px;
+  width: 100%;
+}
+
+.generate-preview .placeholder {
+  color: #ccc;
+  font-size: 0.85rem;
+  padding: 3rem 0;
+}
+
+.type-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 1.25rem;
+  border: 1px solid #e5e5e5;
+}
+
+.type-tab {
+  flex: 1;
+  padding: 0.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 500;
+  background: #fafafa;
+  border: none;
+  color: #888;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.type-tab + .type-tab {
+  border-left: 1px solid #e5e5e5;
+}
+
+.type-tab.active {
+  background: #111;
+  color: #fff;
+}
+
+.preview-actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+/* History / QR Cards */
+.history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.history-header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 0;
+  border: 1px solid #e5e5e5;
+}
+
+.filter-tab {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  background: #fff;
+  border: none;
+  color: #888;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.filter-tab + .filter-tab {
+  border-left: 1px solid #e5e5e5;
+}
+
+.filter-tab.active {
+  background: #111;
+  color: #fff;
+}
+
+.qr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.qr-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  padding: 1rem;
+  transition: border-color 0.15s;
+}
+
+.qr-card:hover {
+  border-color: #ccc;
+}
+
+.qr-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #fafafa;
+  margin-bottom: 0.75rem;
+}
+
+.qr-card-info {
+  margin-bottom: 0.75rem;
+}
+
+.qr-card-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.qr-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.qr-card-type {
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #888;
+  background: #f5f5f5;
+  padding: 0.15rem 0.4rem;
+}
+
+.qr-card-date {
+  font-size: 0.7rem;
+  color: #aaa;
+}
+
+.qr-card-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: #aaa;
+}
+
+.empty-state p {
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  padding: 3rem;
+  color: #aaa;
+  font-size: 0.875rem;
+}
