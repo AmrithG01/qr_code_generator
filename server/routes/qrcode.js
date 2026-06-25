@@ -16,12 +16,6 @@ router.post('/', protect, async (req, res) => {
 
     let qrContent = content;
 
-    // Format WiFi string
-    if (type === 'wifi') {
-      const { ssid, password, encryption } = JSON.parse(content);
-      qrContent = `WIFI:T:${encryption || 'WPA'};S:${ssid};P:${password || ''};;`;
-    }
-
     const qrDataUrl = await QRCode.toDataURL(qrContent, {
       width: 400,
       margin: 2,

@@ -9,7 +9,7 @@ const qrCodeSchema = new mongoose.Schema({
   },
   type: {
     type: String,
-    enum: ['url', 'text', 'wifi'],
+    enum: ['url', 'text'],
     required: true,
   },
   content: {
